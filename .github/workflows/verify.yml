@@ -1,0 +1,74 @@
+name: Verify Lean and build the blueprint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: '4'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Reproduce the integer witnesses
+        run: |
+          python3 -B Tools/generate_rows.py
+          python3 -B Tools/generate_grid.py
+          git diff --exit-code -- JohnNirenberg/Rows
+      - name: Build the proof and check both formulations
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+          use-github-cache: false
+          build: true
+      - name: Display the transitive axiom lists
+        run: lake env lean Checks/Progress.lean
+      - name: Replay the solution and all its imports in an empty environment
+        run: lake env leanchecker --fresh -v JohnNirenbergStatement.Solution
+      - name: Install blueprint dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends latexmk lmodern texlive-latex-recommended texlive-fonts-recommended graphviz libgraphviz-dev
+          python3 -m venv "$RUNNER_TEMP/blueprint"
+          "$RUNNER_TEMP/blueprint/bin/pip" install -r blueprint/requirements.txt
+          echo "$RUNNER_TEMP/blueprint/bin" >> "$GITHUB_PATH"
+      - name: Build the blueprint, check its declarations and render the source index
+        run: |
+          leanblueprint pdf
+          leanblueprint web
+          python -B Tools/build_site.py
+      - name: Upload the verified website
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: _build
+
+  pages:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.repository == 'alizeisnotalice/john-nirenberg-lean'
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Deploy GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

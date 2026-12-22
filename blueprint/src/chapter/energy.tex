@@ -1,0 +1,70 @@
+\section{Summing across parent depths}
+
+For each parent \(U\) let \(H=\sum_{j<n}h_j\),
+\(k=3/(1-b)\), \(G(z)=1-\exp(-kz/b)\).
+The weight \(W_U\) equals \(G(H)-\mathbb E G(H)\) on \(U\) and zero
+outside it. Its cost is \(|U|\) times the energy \(E_U\). This energy
+adds \(5/128\) times the weighted sum of squared slice jumps to
+\(\mathbb E G(H)^2\).
+
+\begin{proposition}[Local energy]\label{prop:local}
+\lean{JohnNirenberg.Three.parent_energy}\leanok
+For \(i\ge17\), the energy satisfies
+\[
+ E_U\le 2\mathbb E G(H_i)-\frac{k}{4b}\mathbb E H_i+
+                 \frac{e_i}{b}a ,
+\]
+where \(e_i\) is the error for cutoff \(i\) defined in the library.
+\end{proposition}
+\begin{proof}
+\leanok
+Product entropy bounds the sum of the coordinate sensitivities.
+Changing the first revelation time by one step changes only one gap.
+Summing these slice differences and the discarded terms gives a common
+energy for the three cutoffs.
+\end{proof}
+
+\begin{lemma}[Weighted variance]\label{lem:variance}
+\lean{JohnNirenberg.Three.Tensor.variance_sum}\leanok
+For functions \(F_j\) on a finite product, let \(V_i\) denote expected
+conditional variance in coordinate \(i\). If \(w_{ji}\ge1\) and
+\(\sum_j 1/w_{ji}\le K=7+\sqrt2\) for each \(i\), then
+\[
+ \mathrm{Var}\left(\sum_j F_j\right)
+ \le K\sum_j\left(\mathrm{Var}(F_j)+
+         \sum_i(w_{ji}-1)V_i(F_j)\right).
+\]
+\end{lemma}
+\begin{proof}
+\leanok
+Average one coordinate at a time. Apply weighted Cauchy--Schwarz to
+the increments, then telescope the unweighted variance terms.
+Averaging a different coordinate cannot increase \(V_i\).
+\end{proof}
+
+\begin{lemma}[One jump]\label{lem:credit}
+\lean{JohnNirenberg.Three.Tensor.credit_step}\leanok
+For a jump at \(p\in(0,1)\) and a current coordinate weight \(w\), the
+charge covers \((w-1)\min(p,1-p)^2\) plus the mean child charge.
+\end{lemma}
+\begin{proof}
+\leanok
+Use \(5|p-c|/128\) for centers \(-8<c<9\). For farther centers
+use \((w(2\sqrt2-2)-1)p(1-p)+w(2-\sqrt2)/3\).
+Check the two children at \(2p\) and \(2p-1\). Cuts on an endpoint
+or outside the interval carry zero charge.
+\end{proof}
+
+\begin{theorem}[Tree estimate]\label{thm:tree}
+\lean{JohnNirenberg.Three.tensorEstimate}\leanok
+For every finite stopping tree used in the argument,
+\(\int_Q(\sum_U W_U)^2\le K\sum_U |U|E_U\).
+\end{theorem}
+\begin{proof}
+\uses{lem:variance,lem:credit,lem:words}\leanok
+Keep the restricted ancestor functions at each node. At most five strict
+ancestors have nearby centers per coordinate. For farther centers at
+most one jump is active, and the weight grows by \(\sqrt2\).
+The reciprocal sum stays within \(K\). Induct on the remaining tree
+depth using the weighted variance bound and the jump charges.
+\end{proof}

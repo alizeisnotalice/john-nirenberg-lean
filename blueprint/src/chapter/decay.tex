@@ -1,0 +1,65 @@
+\section{First passage and the two-sided tail}
+
+Set \(L=2^{12}\), \(s_i=2^{i-1}+4L\) and \(A_i=\{g>s-s_i+L\}\).
+On each path stop at the first dyadic mean above \(s-s_{21}\).
+Select a crossing child when its mean also exceeds \(s-L\).
+
+\begin{lemma}[Testing]\label{lem:testing}
+\lean{JohnNirenberg.Three.pairing_lower}\leanok
+On every eligible parent \(U\), for \(i=19,20,21\),
+\[
+  \int_{Q\cap A_i} W_U\ge
+  |U|\left(\mathbb E G(H_i)-\frac{3k}{2Lb}a\right).
+\]
+\end{lemma}
+\begin{proof}
+\uses{lem:normalize,lem:words}\leanok
+Control the loss outside \(A_i\) by stopping at the first bad ternary
+cell. The bound on the positive part controls the centering term.
+\end{proof}
+
+\begin{proposition}[Packing]\label{prop:pack}
+\lean{JohnNirenberg.Three.EnergyWitness.pack}\leanok
+For \(s\ge s_{21}\), the fraction of selected volume through any finite
+depth is at most
+\[
+  2^{-3/8}\left(\frac34\,q_{19}+\frac3{16}\,q_{20}
+     +\frac1{16}\,q_{21}\right),\qquad q_i=|Q\cap A_i|/|Q|.
+\]
+\end{proposition}
+\begin{proof}
+\uses{prop:mass,prop:local,thm:tree,lem:testing}\leanok
+Combine the common energy and the three tests with weights
+\(1/2,1/4,1/4\). Complete the square with the sum of the centered
+weights. Squaring the combination of nested indicators gives precisely
+\(3/4,3/16,1/16\).
+\end{proof}
+
+\begin{lemma}[Decay]\label{lem:decay}
+\lean{JohnNirenberg.Three.FirstPassage.bound}\leanok
+The first-passage recurrence implies \(P(s)\le 2^{-s/2^{20}}\) for
+\(s\ge1\).
+\end{lemma}
+\begin{proof}
+\uses{prop:pack,lem:detect}\leanok
+Put \(P_i=P(s-s_i)\). The ordinary crossings add at most \(P_{21}/(2L)\).
+Thus \(P(s)\le 2^{-3/8}(3P_{19}/4+3P_{20}/16+P_{21}/16)+P_{21}/(2L)\)
+for \(s\ge s_{21}\). The exponential is a supersolution by the scalar
+trial inequality. Start the induction with \(P(s)\le 1/(2s)\).
+\end{proof}
+
+\begin{theorem}[Dimension-free estimate]\label{thm:main}
+\lean{JohnNirenbergStatement.explicit_bound}\leanok
+For every \(d\ge1\), \(Q,f\) as above with \(0<B_Q(f)<\infty\),
+and \(t>0\),
+\[
+ \frac{|\{x\in Q:|f(x)-f_Q|>t\}|}{|Q|}
+ \le 2\exp\left(-\frac{\log 2}{2^{20}}\frac{t}{B_Q(f)}\right).
+\]
+\end{theorem}
+\begin{proof}
+\uses{lem:geometry,lem:normalize,lem:decay,lem:detect}\leanok
+Apply dyadic detection and decay to \(g\) and \(-g\), then add.
+For \(t/B_Q(f)\le1\) the right side already exceeds one.
+Undo the normalization.
+\end{proof}

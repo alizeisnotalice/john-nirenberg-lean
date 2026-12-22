@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean declarations · John–Nirenberg</title>
+  <link rel="stylesheet" href="@HOME@style.css">
+</head>
+<body>
+  <header><a class="brand" href="@HOME@"><span class="mark" aria-hidden="true"></span> John–Nirenberg</a>
+    <nav aria-label="Project"><a href="@HOME@blueprint/">Blueprint</a><a href="@REPO@">GitHub ↗</a></nav></header>
+  <main>
+    <p class="eyebrow">Source index</p>
+    <h1>Lean declarations</h1>
+    <p>Choose a name to open the corresponding lines in the verified source.</p>
+    <input type="search" id="query" aria-label="Filter declarations" placeholder="Filter by name or file, e.g. tensorEstimate">
+    <div role="status" id="count"></div>
+    <div class="index">@ROWS@</div>
+  </main>
+  <script>
+    const input = document.querySelector('#query');
+    const rows = [...document.querySelectorAll('.index a')];
+    function filter() {
+      const q = input.value.trim().toLowerCase();
+      let visible = 0;
+      for (const row of rows) {
+        row.hidden = !row.textContent.toLowerCase().includes(q);
+        if (!row.hidden) visible++;
+      }
+      document.querySelector('#count').textContent = visible + ' of ' + rows.length + ' declarations';
+    }
+    input.addEventListener('input', filter);
+    filter();
+    if (location.hash.startsWith('#doc/')) {
+      const name = decodeURIComponent(location.hash.slice(5));
+      const row = document.getElementById('decl-' + name);
+      if (row) location.replace(row.href);
+      else { input.value = name; filter(); }
+    }
+  </script>
+</body>
+</html>

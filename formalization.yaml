@@ -1,0 +1,38 @@
+title: A dimension-free John–Nirenberg inequality for cubes
+problem:
+  source: "https://arxiv.org/pdf/1702.00602#page=2"
+  label: "Question J-N"
+  scope: "Finite axis-parallel cubes in all positive dimensions with Lebesgue measure"
+  seminorm: "Supremum of mean absolute deviations on all positive-side subcubes"
+  tail: "Strict, two-sided, centered at the mean"
+  constants:
+    prefactor: 2
+    exponential_rate: "log(2)/2^20"
+  exclusions:
+    - Optimality of the constants
+    - Other geometric bases
+    - The separate John–Strömberg pair problem
+prover:
+  lean: "4.36.0"
+  mathlib: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  allowed_axioms: [propext, Classical.choice, Quot.sound]
+statement_module: JohnNirenbergStatement.Challenge
+solution_module: JohnNirenbergStatement.Solution
+results:
+  - statement: JohnNirenbergStatement.Explicit
+    proof: JohnNirenbergStatement.explicit_bound
+    library_theorem: JohnNirenberg.johnNirenberg
+  - statement: JohnNirenbergStatement.Question
+    proof: JohnNirenbergStatement.answer
+    library_theorem: JohnNirenberg.exists_constants
+  - statement: JohnNirenberg.DimensionFree
+    proof: JohnNirenberg.dimensionFree
+checks:
+  - lake build
+  - lake env lean Checks/Progress.lean
+  - lake env leanchecker --fresh JohnNirenbergStatement.Solution
+finite_data:
+  centered_moment_intervals: 352
+  grid_steps: 45
+  verification: "Lean kernel reduction on integer witnesses"
+assistance: "OpenAI Codex assisted with the mathematics and the Lean formalization."

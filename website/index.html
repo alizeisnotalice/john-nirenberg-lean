@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Lean 4 proof of a dimension-free John–Nirenberg inequality on finite axis-parallel cubes.">
+  <title>A dimension-free John–Nirenberg inequality for cubes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><span class="mark" aria-hidden="true"></span> John–Nirenberg</a>
+  <nav aria-label="Project"><a href="blueprint/">Blueprint</a><a href="docs/">Declarations</a><a href="@REPO@">GitHub ↗</a></nav>
+</header>
+<main>
+  <p class="eyebrow">Harmonic analysis &nbsp; / &nbsp; Lean 4</p>
+  <h1>A dimension-free<br>John–Nirenberg inequality for cubes</h1>
+  <p class="authors">Yibo Peng <span>·</span> Haotian Tang <span>·</span> Zhihao Zheng</p>
+  <article>
+    <h2>The theorem</h2>
+    <p>Let <i>Q</i> be a finite axis-parallel cube of positive side length in ℝ<sup><i>d</i></sup>, for any <i>d</i> ≥ 1.
+    For a real integrable function <i>f</i>, let <i>B</i> be the supremum of its mean absolute deviation from the mean on each axis-parallel subcube of <i>Q</i>, including <i>Q</i>.</p>
+    <p>If 0 &lt; <i>B</i> &lt; ∞, then for every <i>t</i> &gt; 0,</p>
+    <div class="formula" aria-label="The fraction of the cube where the absolute deviation exceeds t is at most two raised to the power one minus t divided by two to the twentieth times B.">
+      <math display="block">
+        <mfrac><mrow><mo>|</mo><mo>{</mo><mi>x</mi><mo>∈</mo><mi>Q</mi><mo>:</mo><mo>|</mo><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>−</mo><msub><mi>f</mi><mi>Q</mi></msub><mo>|</mo><mo>&gt;</mo><mi>t</mi><mo>}</mo><mo>|</mo></mrow>
+        <mrow><mo>|</mo><mi>Q</mi><mo>|</mo></mrow></mfrac>
+        <mo>≤</mo><msup><mn>2</mn><mrow><mn>1</mn><mo>−</mo><mi>t</mi><mo>/</mo><mo>(</mo><msup><mn>2</mn><mn>20</mn></msup><mi>B</mi><mo>)</mo></mrow></msup><mo>.</mo>
+      </math>
+    </div>
+    <p>The prefactor is 2 and the exponential rate is (log 2) / 2<sup>20</sup> in every dimension.
+    See <a href="https://arxiv.org/pdf/1702.00602#page=2">Cwikel’s Question J-N</a> for the original question.</p>
+    <div class="links"><a href="@REPO@/blob/@REF@/JohnNirenbergStatement/Challenge.lean">Mathlib statement ↗</a>
+    <a href="@REPO@/blob/@REF@/JohnNirenbergStatement/Solution.lean">Lean solution ↗</a></div>
+  </article>
+  <section aria-labelledby="guide">
+    <h2 id="guide">Read the proof</h2>
+    <ol>
+      <li><a href="blueprint/sect0001.html">Cubes and normalization</a></li>
+      <li><a href="blueprint/sect0002.html">A Boolean selection and three cutoffs</a></li>
+      <li><a href="blueprint/sect0003.html">Summing across parent depths</a></li>
+      <li><a href="blueprint/sect0004.html">First passage and the two-sided tail</a></li>
+    </ol>
+    <div class="links"><a href="blueprint/dep_graph_document.html">Dependency graph</a><a href="blueprint.pdf">PDF guide</a><a href="docs/">Search Lean declarations</a></div>
+  </section>
+  <section>
+    <h2>Reproduce the verification</h2>
+    <p>The default build checks the statements and the allowed axioms. The final command replays the proof with its imports in an empty Lean environment.</p>
+    <pre><code>git clone @REPO@.git
+cd john-nirenberg-lean
+lake exe cache get
+lake build
+lake env leanchecker --fresh JohnNirenbergStatement.Solution</code></pre>
+    <div class="links"><a href="@REPO@/actions/workflows/verify.yml">Build history ↗</a><a href="@REPO@/blob/@REF@/CITATION.cff">Citation ↗</a></div>
+  </section>
+</main>
+<footer>Lean 4.36.0 &nbsp; · &nbsp; <a href="@REPO@/blob/@REF@/lake-manifest.json">Pinned dependencies</a></footer>
+</body>
+</html>

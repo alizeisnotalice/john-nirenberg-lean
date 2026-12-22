@@ -1,0 +1,5 @@
+body { --blue: #006c68; }
+.main-text { max-width: 54rem; line-height: 1.65; }
+.main-text a { color: #006c68; }
+.main-text h1, .main-text h2, .main-text h3 { color: #142d3c; }
+.displaymath, mjx-container[display] { overflow-x: auto; overflow-y: hidden; }

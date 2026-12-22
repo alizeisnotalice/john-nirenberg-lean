@@ -1,0 +1,23 @@
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{142D3C}
+\definecolor{sea}{HTML}{006C68}
+\usepackage[unicode,colorlinks,linkcolor=sea,urlcolor=sea,
+  pdftitle={A dimension-free John-Nirenberg inequality for cubes. Lean proof guide},
+  pdfauthor={Yibo Peng, Haotian Tang, Zhihao Zheng}]{hyperref}
+\newcommand{\lean}[1]{\hfill{\small\normalfont\sffamily\color{sea}Lean\enspace\texttt{\detokenize{#1}}}\par\nobreak\smallskip}
+\newcommand{\leanok}{}
+\newcommand{\uses}[1]{}
+\newcommand{\chapterbreak}{\clearpage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{myheadings}
+\markright{\small\sffamily\color{sea}JOHN--NIRENBERG\quad / \quad LEAN PROOF GUIDE}
+\renewcommand{\maketitle}{%
+  {\color{sea}\small\sffamily\bfseries LEAN 4\quad / \quad PROOF GUIDE}\par\medskip
+  {\color{ink}\LARGE\bfseries A dimension-free John--Nirenberg\\[3pt]inequality for cubes}\par\medskip
+  Yibo Peng \quad Haotian Tang \quad Zhihao Zheng\par
+  \href{https://github.com/alizeisnotalice/john-nirenberg-lean}{\small\sffamily github.com/alizeisnotalice/john-nirenberg-lean}\par
+  \thispagestyle{plain}}

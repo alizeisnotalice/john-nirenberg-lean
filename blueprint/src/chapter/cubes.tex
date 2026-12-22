@@ -1,0 +1,56 @@
+\section{Cubes and normalization}
+
+This guide follows the finite-cube formulation of
+\href{https://arxiv.org/pdf/1702.00602\#page=2}{Cwikel's Question J-N}.
+The two constants in the last theorem are chosen simultaneously for all
+positive dimensions.
+
+\begin{definition}[Mean oscillation]\label{def:cubes}
+\lean{JohnNirenbergStatement.seminorm}\leanok
+For a closed axis-parallel cube \(Q\) of positive side length in
+\(\mathbb R^d\) and a real integrable function \(f\) on \(Q\), write
+\[
+  f_U=\frac1{|U|}\int_U f,\qquad
+  B_Q(f)=\sup_{U\subseteq Q}\frac1{|U|}\int_U|f-f_U|.
+\]
+Every positive-side axis-parallel subcube is allowed, including \(Q\).
+The supremum takes values in the extended nonnegative reals.
+\end{definition}
+
+\begin{lemma}[Geometry]\label{lem:geometry}
+\lean{JohnNirenbergStatement.seminorm_eq}\leanok
+The preceding definition agrees with the seminorm in the proof library.
+\end{lemma}
+\begin{proof}
+\uses{def:cubes}\leanok
+The norm on a finite product of real lines in Lean is the maximum norm.
+A closed ball of radius \(r>0\) is the product of the \(d\) closed
+coordinate intervals of length \(2r\). Reindexing the two suprema in
+both directions preserves the containment condition.
+\end{proof}
+
+\begin{lemma}[Normalization]\label{lem:normalize}
+\lean{JohnNirenberg.normalize}\leanok
+If \(0<B_Q(f)<\infty\), then \(g=(f-f_Q)/B_Q(f)\) has mean zero
+and mean oscillation at most one on each subcube.
+\end{lemma}
+\begin{proof}
+\uses{def:cubes}\leanok
+Subtracting a constant leaves all deviations unchanged. Division by
+the positive finite seminorm scales the deviations by its reciprocal.
+For each \(U\) the positive and negative parts of \(g-g_U\) have
+equal integrals, each at most \(|U|/2\).
+\end{proof}
+
+\begin{lemma}[Dyadic detection]\label{lem:detect}
+\lean{JohnNirenberg.Dyadic.upper_le_maximal}\leanok
+Let \(P(s)\) be the supremum over finite depths of the fraction of \(Q\)
+where some dyadic ancestor, including the initial cube, has mean above
+\(s\). Then \(|\{g>s\}\cap Q|/|Q|\le P(s)\).
+\end{lemma}
+\begin{proof}
+\leanok
+Away from grid boundaries the dyadic averages converge almost everywhere
+by differentiation. A strict inequality at the limit holds at some finite
+depth. The finite events increase with the depth.
+\end{proof}
