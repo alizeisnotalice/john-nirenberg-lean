@@ -36,3 +36,45 @@ finite_data:
   grid_steps: 45
   verification: "Lean kernel reduction on integer witnesses"
 assistance: "OpenAI Codex assisted with the mathematics and the Lean formalization."
+
+
+paper_v2:
+  source: "https://hexagonmath.org/2612.05986v2"
+  baseline_commit: "4f973a7be52bab38ecfd4513e39e006464e5b7c9"
+  numbered_results: 15
+  theorem_proposition_lemma_count: 14
+  numbered_remark_count: 1
+  scope_map: "RESULT_MAP.md"
+  verification_module: PaperV2
+  exact_rate: "log(2)/2^20"
+  prefactor: 2
+  additional_results:
+    - {label: "Proposition 2.1", proof: JohnNirenberg.PaperV2.arbitrary_packing}
+    - {label: "Proposition 3.1", proof: JohnNirenberg.Three.mass}
+    - {label: "Proposition 3.2", proof: JohnNirenberg.Three.parent_energy}
+    - {label: "Proposition 3.2 strict error", proof: JohnNirenberg.PaperV2.weighted_error_strict}
+    - {label: "Proposition 3.3", proof: JohnNirenberg.PaperV2.arbitrary_tensor}
+    - {label: "Lemma 3.4", proof: JohnNirenberg.PaperV2.pairing_literal}
+    - {label: "Remark 3.5", proof: JohnNirenberg.PaperV2.grid_remark}
+    - {label: "Lemma 4.1", proof: JohnNirenberg.PaperV2.mask_literal}
+    - {label: "Lemma 4.2", proof: JohnNirenberg.Masks.boolean_moment}
+    - {label: "Lemma 5.1", proof: JohnNirenberg.PaperV2.tangent_literal}
+    - {label: "Lemma 5.2", proof: JohnNirenberg.PaperV2.flow_literal}
+    - {label: "Lemma 6.1", proof: JohnNirenberg.PaperV2.triple_literal}
+    - {label: "Lemma 6.2", proof: JohnNirenberg.PaperV2.scalar_literal}
+    - {label: "Lemma 7.1", proof: JohnNirenberg.PaperV2.Product.weighted_product_variance_literal}
+    - {label: "Lemma 7.2", proof: JohnNirenberg.PaperV2.cut_literal}
+    - {label: "Lemma 7.2 exterior cuts", proof: JohnNirenberg.PaperV2.cut_outside}
+  literal_representation_checks:
+    - JohnNirenberg.PaperV2.selected_union_volume
+    - JohnNirenberg.PaperV2.arbitrary_packing_unions
+    - JohnNirenberg.PaperV2.hold_erasePath
+    - JohnNirenberg.PaperV2.oneBasedSlice_succ
+    - JohnNirenberg.PaperV2.edge_literal
+    - JohnNirenberg.PaperV2.jump_energy_literal
+    - JohnNirenberg.PaperV2.horizon_literal
+    - JohnNirenberg.PaperV2.cut_stays_outside
+  checks:
+    - lake build
+    - lake env lean PaperV2.lean
+    - python3 Tools/replay_v2_checked.py

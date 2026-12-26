@@ -14,6 +14,33 @@ This repository gives a Lean 4 proof of the finite-cube formulation of
 [Michael Cwikel’s Question J-N, p. 2](https://arxiv.org/pdf/1702.00602#page=2).
 The same two constants work in every positive dimension.
 
+## Complete v2 numbered-result supplement
+
+The article [*A three-level proof of the dimension-free John–Nirenberg
+inequality for cubes*](https://hexagonmath.org/2612.05986v2) contains fifteen
+numbered statements (fourteen theorem/proposition/lemma statements and one grid-testing remark). The supplement PaperV2
+keeps the original pinned proof of Theorem 1.1 and verifies every numbered
+conclusion at its actual scope:
+
+* arbitrary finite families of distinct dyadic parents, with no first-crossing
+  restriction and with independently chosen child selections;
+* the same exponential rate from testing only dyadic cubes and their ternary
+  descendants;
+* the weighted variance lemma on arbitrary finite products of probability
+  spaces, for actual square-integrable real functions (not only finite laws);
+* literal scalar inequalities, exact level coefficients, jump accounting and
+  strict error bounds.
+
+The independent all-subcube statement is unchanged. See [the v2 result map](RESULT_MAP.md),
+[reproduction instructions](REPRODUCE.md), and [public prior scope](PRIOR_SCOPE.md).
+**Independent source-only replay:** PASS (2026-12-26), all 129 local
+Lean modules and 26 direct theorem-level axiom checks, using the exact
+Lean/Mathlib pins and an initially empty project output directory.
+[Full replay evidence](verification/independent-source-replay-20261226.log).
+
+Neither a priority claim nor a solution to the separate general
+John–Strömberg-pair problem is made.
+
 ## Theorem
 
 Let $Q$ be an axis-parallel cube of finite positive side length in $\mathbb R^d$,

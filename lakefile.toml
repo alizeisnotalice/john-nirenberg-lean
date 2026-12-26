@@ -1,6 +1,6 @@
 name = "johnnirenberg"
 version = "0.1.0"
-defaultTargets = ["JohnNirenberg", "JohnNirenbergStatement", "Checks"]
+defaultTargets = ["JohnNirenberg", "JohnNirenbergStatement", "Checks", "PaperV2"]
 
 [[require]]
 name = "mathlib"
@@ -17,3 +17,6 @@ roots = ["Checks.Target", "Checks.Final"]
 [[lean_lib]]
 name = "JohnNirenbergStatement"
 roots = ["JohnNirenbergStatement.Challenge", "JohnNirenbergStatement.Solution"]
+
+[[lean_lib]]
+name = "PaperV2"

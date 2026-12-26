@@ -1,0 +1,2 @@
+Independent mathematical audit original SHA256 b28118a7fcbc11baeea06d49a759c456bff98ee77661c4f24578fc049dba60f9
+Local cache and executable paths redacted from packaged copy; mathematical content unchanged.

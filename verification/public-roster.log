@@ -1,0 +1,16 @@
+1.1 theorem      100 thm:main
+2.1 proposition  226 prop:pack
+3.1 proposition  375 prop:mass
+3.2 proposition  410 prop:energy
+3.3 proposition  421 prop:tensor
+3.4 lemma        438 lem:pair
+3.5 remark       506 (numbered remark)
+4.1 lemma        524 lem:mask
+4.2 lemma        603 lem:boolean
+5.1 lemma        760 lem:tangent
+5.2 lemma        809 lem:flow
+6.1 lemma        905 lem:triple
+6.2 lemma        976 lem:scalar
+7.1 lemma       1055 lem:var
+7.2 lemma       1151 lem:cut
+counts {'theorem': 1, 'proposition': 4, 'lemma': 9, 'remark': 1} total 15

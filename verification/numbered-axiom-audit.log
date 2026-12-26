@@ -1,0 +1,249 @@
+JohnNirenbergStatement.explicit_bound : JohnNirenbergStatement.Explicit
+'JohnNirenbergStatement.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenbergStatement.answer : JohnNirenbergStatement.Question
+'JohnNirenbergStatement.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.arbitrary_packing : ∀ {d : ℕ} {Q : JohnNirenberg.Cube d} {f : JohnNirenberg.Point d → ℝ},
+  JohnNirenberg.Normalized Q f →
+    ∀ (s : ℝ),
+      JohnNirenberg.Three.shift 21 ≤ s →
+        ∀ (F : Finset (JohnNirenberg.Cube d)),
+          (∀ P ∈ F, JohnNirenberg.PaperV2.Desc Q P) →
+            (∀ P ∈ F, JohnNirenberg.mean P f ≤ s - JohnNirenberg.Three.shift 21) →
+              ∑ P ∈ F, JohnNirenberg.Three.selected f s P ≤
+                JohnNirenberg.Three.coeff *
+                  (3 / 4 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 19) +
+                      3 / 16 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 20) +
+                    1 / 16 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 21))
+'JohnNirenberg.PaperV2.arbitrary_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.Three.mass : ∀ {d : ℕ} {u : JohnNirenberg.Masks.Sign d → ℝ} {n : ℕ},
+  JohnNirenberg.Three.Enough d n →
+    JohnNirenberg.Masks.Boolean u →
+      JohnNirenberg.Masks.density u ≤ JohnNirenberg.Three.b →
+        JohnNirenberg.Three.massFloor * JohnNirenberg.Masks.density u ≤
+          JohnNirenberg.Masks.acc n (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ 19))
+                  (JohnNirenberg.Masks.hidden d) /
+                2 +
+              JohnNirenberg.Masks.acc n (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ 20))
+                  (JohnNirenberg.Masks.hidden d) /
+                4 +
+            JohnNirenberg.Masks.acc n (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ 21))
+                (JohnNirenberg.Masks.hidden d) /
+              4
+'JohnNirenberg.Three.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.Three.parent_energy : ∀ {d : ℕ} {u : JohnNirenberg.Masks.Sign d → ℝ},
+  JohnNirenberg.Masks.Boolean u →
+    ∀ {i : ℕ},
+      17 ≤ i →
+        ∀ (n : ℕ) (m : JohnNirenberg.Masks.Mask d),
+          JohnNirenberg.Three.energy u n m ≤
+            2 *
+                  JohnNirenberg.Three.pathMean (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ i))
+                    JohnNirenberg.Three.gain n m -
+                JohnNirenberg.Three.D / JohnNirenberg.Three.b *
+                  JohnNirenberg.Masks.acc n (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ i)) m +
+              JohnNirenberg.Three.error i * JohnNirenberg.Masks.project u m / JohnNirenberg.Three.b
+'JohnNirenberg.Three.parent_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenberg.PaperV2.weighted_error_strict : JohnNirenberg.Three.error 19 / 2 + JohnNirenberg.Three.error 20 / 4 +
+    JohnNirenberg.Three.error 21 / 4 <
+  1 / 2 ^ 8
+'JohnNirenberg.PaperV2.weighted_error_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.arbitrary_tensor : ∀ {d : ℕ} (Q : JohnNirenberg.Cube d) (F : Finset (JohnNirenberg.Cube d)),
+  (∀ P ∈ F, JohnNirenberg.PaperV2.Desc Q P) →
+    ∀ (u : JohnNirenberg.Cube d → JohnNirenberg.Masks.Sign d → ℝ) (n : ℕ),
+      MeasureTheory.IntegrableOn (fun x => (∑ P ∈ F, JohnNirenberg.Three.W P (u P) n x) ^ 2) Q.carrier
+          MeasureTheory.volume ∧
+        ∫ (x : JohnNirenberg.Point d) in Q.carrier, (∑ P ∈ F, JohnNirenberg.Three.W P (u P) n x) ^ 2 ≤
+          JohnNirenberg.Three.K *
+            ∑ P ∈ F,
+              JohnNirenberg.Three.energy (u P) n (JohnNirenberg.Masks.hidden d) * MeasureTheory.volume.real P.carrier
+'JohnNirenberg.PaperV2.arbitrary_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.pairing_literal : ∀ {m d : ℕ} {Q P : JohnNirenberg.Cube d} {f : JohnNirenberg.Point d → ℝ}
+  {s : ℝ},
+  JohnNirenberg.Normalized Q f →
+    P.carrier ⊆ Q.carrier →
+      JohnNirenberg.mean P f ≤ s - JohnNirenberg.Three.shift 21 →
+        19 ≤ m ∧ m ≤ 21 →
+          ∀ (n : ℕ),
+            (∫ (x : JohnNirenberg.Point d) in Q.carrier,
+                  (JohnNirenberg.Three.level f s m).indicator (JohnNirenberg.Three.weight f s n P) x) /
+                MeasureTheory.volume.real P.carrier ≥
+              JohnNirenberg.Three.retained (JohnNirenberg.Three.pick P f s) n m -
+                3 * JohnNirenberg.Three.k / (2 * JohnNirenberg.Three.L) *
+                    JohnNirenberg.Masks.density (JohnNirenberg.Three.pick P f s) /
+                  JohnNirenberg.Three.b
+'JohnNirenberg.PaperV2.pairing_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.grid_remark : ∀ {d : ℕ} {Q : JohnNirenberg.Cube d} {f : JohnNirenberg.Point d → ℝ},
+  1 ≤ d →
+    MeasureTheory.IntegrableOn f Q.carrier MeasureTheory.volume →
+      ∀ (B : ℝ),
+        0 < B →
+          (∀ (U : JohnNirenberg.Cube d), JohnNirenberg.PaperV2.GridTest Q U → JohnNirenberg.oscillation U f ≤ B) →
+            ∀ (t : ℝ), 0 < t → JohnNirenberg.tail Q f t ≤ 2 * Real.exp (-(Real.log 2 / 2 ^ 20) * t / B)
+'JohnNirenberg.PaperV2.grid_remark' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.mask_literal : ∀ {d : ℕ} {s t : ↑(Set.Icc 0 1)} {q : ℝ},
+  1 / 4 ≤ ↑s →
+    ↑s ≤ ↑t →
+      1 < q →
+        q ≤ 3 / 2 →
+          ∀ (σ : ℝ) (u : JohnNirenberg.Masks.Sign d → ℝ),
+            (((JohnNirenberg.Masks.letter s).tensor d).lp q fun a =>
+                JohnNirenberg.Masks.clip σ (JohnNirenberg.Masks.project u a)) ≤
+              ((JohnNirenberg.Masks.letter t).tensor d).lp (1 + ↑s / ↑t * (q - 1)) fun a =>
+                JohnNirenberg.Masks.clip σ (JohnNirenberg.Masks.project u a)
+'JohnNirenberg.PaperV2.mask_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.Masks.boolean_moment : ∀ {d : ℕ} {u : JohnNirenberg.Masks.Sign d → ℝ},
+  JohnNirenberg.Masks.Boolean u →
+    (((JohnNirenberg.Masks.letter JohnNirenberg.Masks.quarter).tensor d).avg fun m =>
+        JohnNirenberg.Masks.project u m ^ (13 / 9)) ≤
+      JohnNirenberg.Mesh.Φ (JohnNirenberg.Masks.density u)
+'JohnNirenberg.Masks.boolean_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.tangent_literal : ∀ {x A t : ℝ},
+  0 < t →
+    0 < A →
+      A ≤ 7 / 8 →
+        t ≤ A ^ 2 / 2 ^ 15 →
+          JohnNirenberg.Three.σ ≤ A ^ 2 / (3 * 2 ^ 11) →
+            x ≤ 1 →
+              2 ^ (1 / 5) * t ≤ x →
+                JohnNirenberg.Mesh.Φ x ≤
+                  JohnNirenberg.Three.star *
+                    (JohnNirenberg.Three.C A * A ^ (3 / 5) * (x - t) +
+                      JohnNirenberg.Three.D₀ A * A ^ (-2 / 5) *
+                        JohnNirenberg.Masks.clip JohnNirenberg.Three.σ x ^ (3 / 2))
+'JohnNirenberg.PaperV2.tangent_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.flow_literal : ∀ {d : ℕ} (u : JohnNirenberg.Masks.Sign d → ℝ),
+  JohnNirenberg.Masks.Boolean u →
+    ∀ (m N : ℕ),
+      19 ≤ m ∧ m ≤ 21 →
+        JohnNirenberg.Masks.acc N (JohnNirenberg.Three.flow u (JohnNirenberg.Three.δ m) JohnNirenberg.Three.σ (3 / 2))
+            (JohnNirenberg.Masks.hidden d) ≤
+          2 ^ (-2 - (3 + 17 * (↑m - 20)) / 128) * JohnNirenberg.Masks.density u
+'JohnNirenberg.PaperV2.flow_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.triple_literal : ∀ {x y c v : ℝ},
+  0 ≤ x →
+    0 ≤ y →
+      0 ≤ c →
+        x + y + c = 3 →
+          2 ≤ x + y →
+            0 < v →
+              (x - 1) ^ 2 + (y - 1) ^ 2 ≤ 2 * (x * Real.log x + y * Real.log y + c * Real.log c) ∧
+                (Real.exp (-v * x) - Real.exp (-v)) ^ 2 + (Real.exp (-v * y) - Real.exp (-v)) ^ 2 ≤
+                  1 / 2 * (1 - Real.exp (-v)) ^ 2 * (1 + Real.exp (-2 * v)) * ((x - 1) ^ 2 + (y - 1) ^ 2)
+'JohnNirenberg.PaperV2.triple_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.scalar_literal : ∀ {z : ℝ},
+  z ∈ Set.Icc 0 (JohnNirenberg.Three.b * (1 - JohnNirenberg.Three.b)) →
+    JohnNirenberg.Three.η * JohnNirenberg.Three.charge z +
+        JohnNirenberg.Three.D *
+          ((1 - JohnNirenberg.Three.b) * (1 - Real.exp (-2 * JohnNirenberg.Three.ρ * z)) +
+            z / JohnNirenberg.Three.b * Real.exp (-2 * JohnNirenberg.Three.ρ * z)) ≤
+      1 - Real.exp (-2 * JohnNirenberg.Three.ρ * z)
+'JohnNirenberg.PaperV2.scalar_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.Product.weighted_product_variance_literal : ∀ {d : ℕ} {Ω : Fin d → Type u_1}
+  [inst : (i : Fin d) → MeasurableSpace (Ω i)] (μ : (i : Fin d) → MeasureTheory.Measure (Ω i))
+  [∀ (i : Fin d), MeasureTheory.IsProbabilityMeasure (μ i)] {J : Type u_2} [inst_2 : Fintype J] {K : ℝ}
+  {W : J → Fin d → ℝ},
+  1 ≤ d →
+    (∀ (j : J) (i : Fin d), 1 ≤ W j i) →
+      (∀ (i : Fin d), ∑ j, 1 / W j i ≤ K) →
+        ∀ (F : J → JohnNirenberg.PaperV2.Product.X → ℝ),
+          (∀ (j : J), MeasureTheory.MemLp (F j) 2 (JohnNirenberg.PaperV2.Product.P μ)) →
+            ProbabilityTheory.variance (fun x => ∑ j, F j x) (JohnNirenberg.PaperV2.Product.P μ) ≤
+              K *
+                ∑ j,
+                  (ProbabilityTheory.variance (F j) (JohnNirenberg.PaperV2.Product.P μ) +
+                    ∑ i,
+                      (W j i - 1) *
+                        ∫ (x : (i : Fin d) → Ω i),
+                          ∫ (a : Ω i),
+                            (F j (Function.update x i a) - JohnNirenberg.PaperV2.Product.smooth μ i (F j) x) ^
+                              2 ∂μ i ∂JohnNirenberg.PaperV2.Product.P μ)
+'JohnNirenberg.PaperV2.Product.weighted_product_variance_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+JohnNirenberg.PaperV2.cut_literal : ∀ (c ξ p : ℝ),
+  1 ≤ ξ →
+    (JohnNirenberg.Three.Tensor.Near c → ξ = 1) →
+      0 < p ∧ p < 1 →
+        (ξ - 1) * JohnNirenberg.Three.Tensor.V p ≤ JohnNirenberg.Three.Tensor.credit c ξ p ∧
+          (ξ - 1) * JohnNirenberg.Three.Tensor.tent p ^ 2 +
+              (JohnNirenberg.Three.Tensor.nextCredit c ξ p false + JohnNirenberg.Three.Tensor.nextCredit c ξ p true) /
+                2 ≤
+            JohnNirenberg.Three.Tensor.credit c ξ p
+'JohnNirenberg.PaperV2.cut_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenberg.PaperV2.cut_outside : ∀ (c ξ p : ℝ),
+  p ∉ Set.Ioo 0 1 →
+    JohnNirenberg.Three.Tensor.nextCredit c ξ p false = 0 ∧ JohnNirenberg.Three.Tensor.nextCredit c ξ p true = 0
+'JohnNirenberg.PaperV2.cut_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.selected_union_volume : ∀ {d : ℕ} (f : JohnNirenberg.Point d → ℝ) (s : ℝ)
+  (P : JohnNirenberg.Cube d),
+  MeasureTheory.volume.real (JohnNirenberg.PaperV2.selectedUnion f s P) = JohnNirenberg.Three.selected f s P
+'JohnNirenberg.PaperV2.selected_union_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.arbitrary_packing_unions : ∀ {d : ℕ} {Q : JohnNirenberg.Cube d} {f : JohnNirenberg.Point d → ℝ},
+  JohnNirenberg.Normalized Q f →
+    ∀ (s : ℝ),
+      JohnNirenberg.Three.shift 21 ≤ s →
+        ∀ (F : Finset (JohnNirenberg.Cube d)),
+          (∀ P ∈ F, JohnNirenberg.PaperV2.Desc Q P) →
+            (∀ P ∈ F, JohnNirenberg.mean P f ≤ s - JohnNirenberg.Three.shift 21) →
+              ∑ P ∈ F, MeasureTheory.volume.real (JohnNirenberg.PaperV2.selectedUnion f s P) ≤
+                JohnNirenberg.Three.coeff *
+                  (3 / 4 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 19) +
+                      3 / 16 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 20) +
+                    1 / 16 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 21))
+'JohnNirenberg.PaperV2.arbitrary_packing_unions' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.hold_erasePath : ∀ {d n : ℕ} (i : Fin d) (w : JohnNirenberg.Three.Path d n) (e : Bool) (j : ℕ),
+  JohnNirenberg.Three.hold (JohnNirenberg.PaperV2.insertHiddenPath i (JohnNirenberg.PaperV2.erasePath i w)) i e j =
+    JohnNirenberg.Three.hold w i e j
+'JohnNirenberg.PaperV2.hold_erasePath' depends on axioms: [propext, Quot.sound]
+@JohnNirenberg.PaperV2.oneBasedSlice_succ : ∀ {d n : ℕ} (u : JohnNirenberg.Masks.Sign d → ℝ) (i : Fin d)
+  (w : JohnNirenberg.Three.Path d n) (e : Bool) (j : ℕ),
+  JohnNirenberg.PaperV2.oneBasedSlice u i (JohnNirenberg.PaperV2.erasePath i w) e (j + 1) =
+    JohnNirenberg.Three.slice u (JohnNirenberg.Masks.hidden d) w i e j
+'JohnNirenberg.PaperV2.oneBasedSlice_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.edge_literal : ∀ {d : ℕ} (u : JohnNirenberg.Masks.Sign d → ℝ) (n : ℕ) (i : Fin d) (e : Bool),
+  JohnNirenberg.Three.edge u n (JohnNirenberg.Masks.hidden d) i e =
+    ∑ j,
+      (1 / 3) ^ (↑j + 1) *
+        JohnNirenberg.PaperV2.avgOtherPath i fun w =>
+          (JohnNirenberg.PaperV2.oneBasedSlice u i w e (↑j + 1) -
+              JohnNirenberg.PaperV2.oneBasedSlice u i w e (↑j + 1 + 1)) ^
+            2
+'JohnNirenberg.PaperV2.edge_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.jump_energy_literal : ∀ {d : ℕ} (u : JohnNirenberg.Masks.Sign d → ℝ) (n : ℕ),
+  JohnNirenberg.Three.jumpEnergy u n (JohnNirenberg.Masks.hidden d) =
+    ∑ i,
+      ∑ j,
+        (1 / 3) ^ (↑j + 1) *
+          (((JohnNirenberg.PaperV2.avgOtherPath i fun w =>
+                (JohnNirenberg.PaperV2.oneBasedSlice u i w true (↑j + 1) -
+                    JohnNirenberg.PaperV2.oneBasedSlice u i w true (↑j + 1 + 1)) ^
+                  2) +
+              JohnNirenberg.PaperV2.avgOtherPath i fun w =>
+                (JohnNirenberg.PaperV2.oneBasedSlice u i w false (↑j + 1) -
+                    JohnNirenberg.PaperV2.oneBasedSlice u i w false (↑j + 1 + 1)) ^
+                  2) /
+            2)
+'JohnNirenberg.PaperV2.jump_energy_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenberg.PaperV2.horizon_literal : ∀ (d n : ℕ),
+  JohnNirenberg.Three.Enough d n ↔ ↑d * (1 / 3) ^ n ≤ (1 / 2) ^ 10 * (1 / 2) ^ d
+'JohnNirenberg.PaperV2.horizon_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenberg.PaperV2.cut_stays_outside : ∀ p ∉ Set.Ioo 0 1, 2 * p ∉ Set.Ioo 0 1 ∧ 2 * p - 1 ∉ Set.Ioo 0 1
+'JohnNirenberg.PaperV2.cut_stays_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+       13.98 real         1.15 user         2.48 sys
+          2658107392  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              166968  page reclaims
+               96107  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3146  voluntary context switches
+              150476  involuntary context switches
+         26562633018  instructions retired
+         15136112086  cycles elapsed
+           405775520  peak memory footprint

@@ -36,9 +36,13 @@ jobs:
           use-github-cache: false
           build: true
       - name: Display the transitive axiom lists
-        run: lake env lean Checks/Progress.lean
+        run: |
+          lake env lean Checks/Progress.lean
+          lake env lean PaperV2.lean
       - name: Replay the solution and all its imports in an empty environment
-        run: lake env leanchecker --fresh -v JohnNirenbergStatement.Solution
+        run: |
+          lake env leanchecker --fresh -v JohnNirenbergStatement.Solution
+          lake env leanchecker --fresh -v PaperV2
       - name: Install blueprint dependencies
         run: |
           sudo apt-get update

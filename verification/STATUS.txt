@@ -1,0 +1,3 @@
+Independent source-only replay: PASS, 2026-12-26 (Lean 4.36.0, pinned Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842).
+129 local Lean source modules compiled from an empty project artifact directory; 26 named theorem-level standard-axiom audits passed. All 15 numbered manuscript environments covered. The original Lean proof sources are byte-identical to baseline 4f973a7be52bab38ecfd4513e39e006464e5b7c9.
+Full replay log: independent-source-replay-20261226.log. The log redacts local filesystem paths only.

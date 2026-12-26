@@ -1,0 +1,515 @@
+PIN mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+PIN plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+PIN LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+PIN importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+PIN proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+PIN aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+PIN Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+PIN batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+PIN Cli 50810f72af7618bee62fe9800dc26e806c188703
+SOURCE PLAN 129 local modules; 33 direct external imports; 26 unique axiom targets
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[1/129] PASS JohnNirenberg.Basic 3.26s SHA256_SOURCE=843b45f93ea6995ab2b06cf9f869c8d2a5d66b0debaeb6611ca6dd7ddea0752b
+[2/129] PASS JohnNirenberg.Cubes 2.06s SHA256_SOURCE=0c9f57c9934044dfcdbfa3441623409cc8143dbe4d7e910bfecd48bb35e1fc2a
+[3/129] PASS JohnNirenberg.Subdivision 2.43s SHA256_SOURCE=f47f1fe2ea0510f5e9f70a9e83f6be7190432c74b400f48d6a9ef24576fb8390
+[4/129] PASS JohnNirenberg.OneSided 1.87s SHA256_SOURCE=597295d6860b9f0deb044962716ea67d1ded383a2bdd30cfc90e89b6c5f27d62
+[5/129] PASS JohnNirenberg.Dyadic 1.89s SHA256_SOURCE=bb792c0baf3a140105591e08da78a3b017ab9623b7c1e6ab3e9bd9e9bdd3a431
+[6/129] PASS JohnNirenberg.Differentiation 1.69s SHA256_SOURCE=e91ab4af452782abf02bb9b867e793594b750a6ae38ba2ff589f5b9fd97d68cd
+[7/129] PASS JohnNirenberg.PowerBounds 1.39s SHA256_SOURCE=0e1c616d573e088adf8f2fd7b30155015a0c07146d6725aac48228ab4b186821
+[8/129] PASS JohnNirenberg.Constants 1.90s SHA256_SOURCE=13201948ea5aa801b6550e63ca0364a3de0d16d1f43a3b85a3bd2bbd3fb3ef48
+[9/129] PASS JohnNirenberg.Decay 1.77s SHA256_SOURCE=d100c6216d2359846ca9fa8bb90f124b162f93bd6095f0366fdf674adbaa4554
+[10/129] PASS JohnNirenberg.FirstCrossing 2.73s SHA256_SOURCE=2589efb69a876ff8cb9acffd202edd4ac8f4670948ac5a0bec7895492f33fdd1
+[11/129] PASS JohnNirenberg.Budget 2.15s SHA256_SOURCE=26506371dba0ce68f464f010de4fa16ab2aa2e97260f6fa9f64207ef5b5ede4a
+[12/129] PASS JohnNirenberg.Testing 2.06s SHA256_SOURCE=24520759bb56dcb6dbcae5ca8e0e00a96a8adbe56be7fb0e7d89aa460b691ec4
+[13/129] PASS JohnNirenberg.Packing 1.73s SHA256_SOURCE=b8d517f99e1f9f98c4072fc7586a222cbacd9bf6ba46f7394dcb4ac806dd81b7
+[14/129] PASS JohnNirenberg.Forest 2.34s SHA256_SOURCE=c3cf315cad8dfbc86abd8c2a110fb36ccea38926b8be24afe7b65e7de3b0a417
+[15/129] PASS JohnNirenberg.Assembly 2.56s SHA256_SOURCE=cdb04b04e340ef7fb2b161a2c1ea62d1cf1edede3b401e520f5af53b6f88ad3c
+[16/129] PASS JohnNirenberg.FiniteLaw 1.43s SHA256_SOURCE=6daaa23e53a9107cfa9d864fc35e78ce556edf9750d605cd6b01ee09451b2f51
+[17/129] PASS JohnNirenberg.Masks 1.77s SHA256_SOURCE=9bb497c0002eea2cbd3af3644e9562fb766d2573585c16ec478debae655fce71
+[18/129] PASS JohnNirenberg.MaskParameters 1.84s SHA256_SOURCE=303a57925295540366d62f39ad9e3a8a698c9b5267ba294dbc30183bcdf3d5ec
+[19/129] PASS JohnNirenberg.PowerShape 2.45s SHA256_SOURCE=fc814190f6322c1f355bd59fd4468c43061ade578f4db76d50875c19ef9a4113
+[20/129] PASS JohnNirenberg.MaskShape 2.05s SHA256_SOURCE=619f7bba683b31a4ffd2ece464601b9c619a3d936526ad1c4f3e27b33fceb36a
+[21/129] PASS JohnNirenberg.GapCurvature 2.01s SHA256_SOURCE=f8de64de8905a4afd790551b60a4ed2ed7d378a132ebad6a83931cf974166531
+[22/129] PASS JohnNirenberg.GapConvex 1.95s SHA256_SOURCE=27fda28a6d036472b59df74643ede979f31a2e05e43ba32d6947e37a4e8fa296
+[23/129] PASS JohnNirenberg.Enclosure 1.36s SHA256_SOURCE=28546b9e1350746d716309edd1255d495cb447ac68cb4aa206be7c6af9c749fd
+[24/129] PASS JohnNirenberg.MeshCells 1.91s SHA256_SOURCE=a40828e9f1eaa278f4f4a29f54b34cab894ed609361ff46c8330bbaabb5db423
+[25/129] PASS JohnNirenberg.MomentCheck 1.71s SHA256_SOURCE=03eb420158decc5d749c05311184e316473a2e2940d45530f1b52d5182347341
+[26/129] PASS JohnNirenberg.Rows.R9_9 4.96s SHA256_SOURCE=5082de0625f827e68b9c9574b45674bf3acdc1b5624d14255dc58520b62f22ba
+[27/129] PASS JohnNirenberg.Rows.R8_9 5.78s SHA256_SOURCE=8ba7808e11d8d2d58e6d83fc6b1f4d9890d2c87775edebab77101e5bf487308e
+[28/129] PASS JohnNirenberg.Rows.R8_5 5.16s SHA256_SOURCE=a734303daa83cac0dc006954876737692258006b97365adc955852a41edfe565
+[29/129] PASS JohnNirenberg.Rows.R7_5 5.25s SHA256_SOURCE=882597ee987280cde28948b5f9492a2d773aa62ccb830723d1193a320ab1c70f
+[30/129] PASS JohnNirenberg.Rows.R7_3 5.15s SHA256_SOURCE=4046e936e6f98efcd6fd2ea835c7fb4af4e58eaffbb69b01d7ddd43e30d3cc5f
+[31/129] PASS JohnNirenberg.Rows.R6_3 5.19s SHA256_SOURCE=55d481f5c87aec0a95990462508fbca8f257846af0419043f2e872d23793ef2c
+[32/129] PASS JohnNirenberg.Rows.R6_2 5.50s SHA256_SOURCE=f99ad5277293f608f43b58ef845c4de69f820bc841b359782f42ece7dca890cc
+[33/129] PASS JohnNirenberg.Rows.R5_2 5.29s SHA256_SOURCE=87b14c4951116565eb7108d4f36cb291fcdf8f83cb9f8f441c8bf99ee8c28f59
+[34/129] PASS JohnNirenberg.Rows.R5_1 5.06s SHA256_SOURCE=9cc2724c405a5b293a3f5b58ee3cc9e8b503371bfba89a50e523bd1305ae074f
+[35/129] PASS JohnNirenberg.Rows.R0_1 4.76s SHA256_SOURCE=dccd04d2ce6c9a4733232735f0ebc56afc1c76ee445453467e1afc1b3db38ba1
+[36/129] PASS JohnNirenberg.Rows.R0_0 4.90s SHA256_SOURCE=fb3fb97b6bb184e5ec8e7a2ee8e3509ec82f03af112ed6b1cbe4816f6b7949ef
+[37/129] PASS JohnNirenberg.MeshProof 3.86s SHA256_SOURCE=a51571c2905288df49c9f60fff05ea526808db0d76b9bfae645410616c2baf3c
+[38/129] PASS JohnNirenberg.ZeroEndpoint 3.86s SHA256_SOURCE=1d09336d92e24cdc209f7fc394d6166ef8f3ff789055cd5060dd473e6a4ce9e5
+[39/129] PASS JohnNirenberg.Interpolation 3.51s SHA256_SOURCE=ddbe42985a85e51471b3c9407863f227aac5145c6183969029a8a6d234f1ae38
+[40/129] PASS JohnNirenberg.Comparison 1.76s SHA256_SOURCE=b7d4c7d3f3b5fc4d0b3b3d06560bc0480633eb6d92ae3fe84f9305f24eab729d
+[41/129] PASS JohnNirenberg.GapSplit 1.97s SHA256_SOURCE=6f9666dd791427375fb601f797025d1b304cdcef1af50522c2b304f57377d6f4
+[42/129] PASS JohnNirenberg.MomentStep 2.18s SHA256_SOURCE=df6b5dd5402cd12d0a0aeb63a709af3743d1494158a35cdd6a42ec5f88ba9bbe
+[43/129] PASS JohnNirenberg.FiniteLp 1.81s SHA256_SOURCE=97fbd3552c6621609d9b83e6be6856548cbf7eb2b5736f3bd0edc6a068e782a3
+[44/129] PASS JohnNirenberg.MaskEndpoints 1.91s SHA256_SOURCE=84ec05c6d229d60ecc494769d80b4e30e6a99f9376748966b17d4709095f9eef
+[45/129] PASS JohnNirenberg.MaskLetter 1.76s SHA256_SOURCE=44de3bbc2e6a38055bc402e9548bf8505eec2963d4b88df55afceb9843ec5c6f
+[46/129] PASS JohnNirenberg.BooleanMoment 1.59s SHA256_SOURCE=6727a7f579d52ca439b11e7f4d2f6cb781bf62650e21f10e3b4e8fdfbb7a2d8d
+[47/129] PASS JohnNirenberg.Walsh 1.94s SHA256_SOURCE=e4d10818a77d0ba71897b07dbb11ea99208dab284a1db914f1499bc545a29c50
+[48/129] PASS JohnNirenberg.MaskComparison 2.06s SHA256_SOURCE=3242c9bbe24e28a862b90650152c70e1704fe0ab3a7ca9ea8fb36612ac58515f
+[49/129] PASS JohnNirenberg.Observation 1.80s SHA256_SOURCE=465969d7d86aaa03a74b115cde4f5d0a481795a1cf672c48906d9f8efde5d636
+[50/129] PASS JohnNirenberg.Marginals 1.53s SHA256_SOURCE=665743f1db5049a395e69df8dc952f938ae4025ef95b2bf82fd6906a2c62346c
+[51/129] PASS JohnNirenberg.ExpSandwich 1.87s SHA256_SOURCE=ebfc4f52f84497e2e16f0be25040a439b5b52db7d05a558f0af31ae1571728f4
+[52/129] PASS JohnNirenberg.EntropyPolynomial 2.35s SHA256_SOURCE=d6d76ac935cdc8b048692766ced13de056cbec09655f0f5ba9de3faf594c1dd8
+[53/129] PASS JohnNirenberg.EntropyTriple 2.03s SHA256_SOURCE=0c7aa7164908379009172e6c33d90503f203318bbf17f7ec0359a14ddb66c721
+[54/129] PASS JohnNirenberg.Swing 1.76s SHA256_SOURCE=97ca146b4bcb26acfd5288bccf60a6abc90c74444febfc3d99c5961e10b22707
+[55/129] PASS JohnNirenberg.ExponentialTriple 1.73s SHA256_SOURCE=b7aed5ca2329ef345df2c2213eed476a75008858eb6d2557bcee42d2a8c31ea1
+[56/129] PASS JohnNirenberg.ProductEntropy 1.84s SHA256_SOURCE=4048f76a9435ff795bda7e0aeff2fac22adc1d05f7e93ef659b35171165c8588
+[57/129] PASS JohnNirenberg.ScalarRatio 2.52s SHA256_SOURCE=5ca5841ea55d13b0f432a71393009a6d034f7ba4e70b7b3472fc4589fbd527fa
+[58/129] PASS JohnNirenberg.ScalarLog 2.39s SHA256_SOURCE=b1819b05347328dd6d597e2259c8db519e937166963fe6964aa801eda41f5275
+[59/129] PASS JohnNirenberg.TangentGap 2.53s SHA256_SOURCE=26f6153793018f97fd6414dd4902f34290eedfb75024edaf28974dc3d9c4aa3a
+[60/129] PASS JohnNirenberg.TangentSmall 2.76s SHA256_SOURCE=0d18c74b75a8d570188ff3ad4a7db2b98335df9c7196bf5881cadc4da2503482
+[61/129] PASS JohnNirenberg.TangentShift 2.07s SHA256_SOURCE=2c93ec0db86679a49e433224c55f371b7e73e011253575e43f9dc09733b6ee6d
+[62/129] PASS JohnNirenberg.Tangent 2.16s SHA256_SOURCE=68da308ededed7e3928efa570a6540b488c2d586a0f30b143487cb81441b65c6
+[63/129] PASS JohnNirenberg.Occupation 1.74s SHA256_SOURCE=e87d3cafaac6fd5571b627c82eb5ae654440752ab4dd505f64cd067acf35fed5
+[64/129] PASS JohnNirenberg.CutoffFlow 1.86s SHA256_SOURCE=8b30eab9fb40c2bdae2987121db5841749cce7b1e2eaebd3223d058234b139c1
+[65/129] PASS JohnNirenberg.FlowStep 2.12s SHA256_SOURCE=1464ab892b50439817297586781f11bf3c402657030096028c837a504e855a73
+[66/129] PASS JohnNirenberg.Grid 1.94s SHA256_SOURCE=7ec5b99b780f3f95fd4ee41ba4ab944dd96ed7bcdbd82ed7788f36714e1d8897
+[67/129] PASS JohnNirenberg.GridCheck 1.81s SHA256_SOURCE=99edccb10894f6554d970b1eb8ab9a2f8b4ab13ca9a735c74ce533f24b3a4973
+[68/129] PASS JohnNirenberg.Rows.Grid19 1.50s SHA256_SOURCE=71dd6699eacc7ee04a04491d42ccde78fa324ca3c639071eb06254363fecb290
+[69/129] PASS JohnNirenberg.Rows.Grid20 1.68s SHA256_SOURCE=2b00591095f856c95434303fd0fa5da011e6d0003f14d5cd0be7b9d2e696ba1d
+[70/129] PASS JohnNirenberg.Rows.Grid21 1.79s SHA256_SOURCE=6caaa51e8c66b22b9d2f9fbd20d52410265c35b2eb49fcaf6486e5a53828ad9b
+[71/129] PASS JohnNirenberg.Loss 1.89s SHA256_SOURCE=4e567375c44a56b62fb35d54e8fa7fddcbd53a022fd5a700e240d7ff1f040afb
+[72/129] PASS JohnNirenberg.Potential 2.21s SHA256_SOURCE=a3fb04861890ee5c1c353d885f9f31f8c709486682d6ff1ab1c151c7bcfc4b1e
+[73/129] PASS JohnNirenberg.ScalarEnergy 3.35s SHA256_SOURCE=1e683f84573d42767d42db1f5ac35d98473a95d8c8f6b577da5a3da204036a93
+[74/129] PASS JohnNirenberg.Paths 2.13s SHA256_SOURCE=933ff3b5a54b24b0da79771dea29ca3e9a7af96905ca6c96e947c2f9779c5892
+[75/129] PASS JohnNirenberg.SumEnergy 2.24s SHA256_SOURCE=ad19c960a1ed2892e0064a9429ff7da1b8db3410275771c77ccc152be309bc3d
+[76/129] PASS JohnNirenberg.EnergyCost 1.81s SHA256_SOURCE=3f8870052a26a707bf9b4ec532c492ade35db9012f8bc4b93678bd9145907b63
+[77/129] PASS JohnNirenberg.Forced 1.43s SHA256_SOURCE=dabd02f9307b70f8fd8575e4c3a9aaa7d5567df595266011015300f8403dad8a
+[78/129] PASS JohnNirenberg.GapMarginals 1.44s SHA256_SOURCE=660a9d0d6cac4c3ecf79d44e4c28b775bc93306110b9b5314437012be9e495f4
+[79/129] PASS JohnNirenberg.Sensitivity 1.66s SHA256_SOURCE=c912d9277ce02274feca7b2bdf44cc7338ba1577d6cc6367aab5232d5dfcc672
+[80/129] PASS JohnNirenberg.Slice 2.87s SHA256_SOURCE=4633047158ec98386451ddfad0ee1ad4a2150851118b1f5ac5cfacd6ac43aea8
+[81/129] PASS JohnNirenberg.Edge 2.73s SHA256_SOURCE=d0566d37954ca84bcebac9f576e3473fd10d39a3e5ed376a2a1cba6f620c8e40
+[82/129] PASS JohnNirenberg.ParentEnergy 1.84s SHA256_SOURCE=a24ea5352ab3a8e1ec81072c9ffb0aa9d6e07ccef065345b8d4a94f6c0d50479
+[83/129] PASS JohnNirenberg.CellMean 2.26s SHA256_SOURCE=f452eec86542f63d85bad4c8a45cc9476b800948f5c99ffab2bda409590de47f
+[84/129] PASS JohnNirenberg.Revelation 2.64s SHA256_SOURCE=93f2002c4d0313ca7989f98bdbac4adcdb5b792e8088bdc8aa1d00a3e83eb81b
+[85/129] PASS JohnNirenberg.CellFunction 1.53s SHA256_SOURCE=0cc99e68e2f13923389a135dc47bbbb9b8b591759bf4f42b7203a297a091a308
+[86/129] PASS JohnNirenberg.Selection 1.68s SHA256_SOURCE=374f5f45e0ec437666e3618cfe24934af21a14aee0019bf8976406fbd57a53c9
+[87/129] PASS JohnNirenberg.CellTests 2.07s SHA256_SOURCE=989ce30d77d158255fafd8d6e25710d1a47ea33d2550aa79f5e00e06f6f11826
+[88/129] PASS JohnNirenberg.BadCells 1.58s SHA256_SOURCE=a9bc2c41499f16a6fee8254a14623c8867d37dc3ecc273908eddee9d3e4753cc
+[89/129] PASS JohnNirenberg.CenterWeight 1.99s SHA256_SOURCE=e6976bfa68af6c3ab97b30a708e638b1341ec1907758137a636e9b6587b6844e
+[90/129] PASS JohnNirenberg.Mass 2.80s SHA256_SOURCE=b410f5c637432837304f44207e2eb51ce4308f4a45b1714fd9f089cf41d88246
+[91/129] PASS JohnNirenberg.ParentBounds 1.76s SHA256_SOURCE=08db8272522654f08b7f9dc7898a10d790681b0d074ab5bd0ee618d27b0ede42
+[92/129] PASS JohnNirenberg.Variance 1.59s SHA256_SOURCE=532bc7605cb97846d184dd15ff17a4beefa8133de18712e1d70ab2e8bd0e592d
+[93/129] PASS JohnNirenberg.VarianceSum 1.46s SHA256_SOURCE=80af9c66711b8ec7c98b195088fc1d6353943c6688350b3598458c9631f89202
+[94/129] PASS JohnNirenberg.Labels 1.60s SHA256_SOURCE=9c6f5d40a5eb3aa523769e08a49bf522addc32fe00605fe9ca8d00f9b412a86a
+[95/129] PASS JohnNirenberg.LabelGeometry 2.27s SHA256_SOURCE=4fac131ce212ae03098a71660271944586fa9f4cb4cd6dfedebf092cb385db15
+[96/129] PASS JohnNirenberg.Resample 1.53s SHA256_SOURCE=3162b51278cb762c0c4b3ed39893f425a6e7420025717a169b69e0cd89c13c7b
+[97/129] PASS JohnNirenberg.JumpStep 2.10s SHA256_SOURCE=f3283c34387a0f9243a5e480dcac0c5137afc66cffa460f2cc188b9c827e54a4
+[98/129] PASS JohnNirenberg.JumpBudget 3.52s SHA256_SOURCE=67e5944220bf1e9fa5df21efc7cad5616c57465201f9df6eb41965c08d5053b7
+[99/129] PASS JohnNirenberg.JumpCredit 4.45s SHA256_SOURCE=c5fc666b13ac727ede9b2977212d0a51e172863682526ca809295fba33636099
+[100/129] PASS JohnNirenberg.CenterCount 4.42s SHA256_SOURCE=7233f232882eed2c4c7128e1edc59396ef049ae968387a773c22d8b01b377778
+[101/129] PASS JohnNirenberg.Reciprocal 2.52s SHA256_SOURCE=5a85e0d7e4ef35ce1ed8ba7193e03106007bad38277f7816b98838096e72dabe
+[102/129] PASS JohnNirenberg.Row 1.81s SHA256_SOURCE=1bd2802cb9116fd424e5be1bb84e1c099eeddc5a7df6156c86401555101bbbd6
+[103/129] PASS JohnNirenberg.Cut 1.83s SHA256_SOURCE=88bf0e40e8459748633fb097cae50972331e671ea79e660a4967d7b800250574
+[104/129] PASS JohnNirenberg.Expansion 1.61s SHA256_SOURCE=2ff99f6d0da5b0a82ad034b0f7263876f3cbb3ce3e0a717794606293f59ed605
+[105/129] PASS JohnNirenberg.RowSplit 1.85s SHA256_SOURCE=122b9b5a07f39e796c0308a5c2b30be215832cd2a155300b01c82d52866edac4
+[106/129] PASS JohnNirenberg.RowCost 1.51s SHA256_SOURCE=e2a04d4d818777b4b860351a1c9aa2f53ae9379c73d228dc5b520d3644f7968b
+[107/129] PASS JohnNirenberg.Rows 1.63s SHA256_SOURCE=8e8b69fa4056f0654d753c92234b8539976fe8b38cd77620bbbe3a4fe75844b7
+[108/129] PASS JohnNirenberg.Insertion 1.43s SHA256_SOURCE=0e8c4e648157031ff205f4cbe5ffbe8fb9ece28ca6accee2cfe6b52d6c8396f5
+[109/129] PASS JohnNirenberg.InsertionCost 1.55s SHA256_SOURCE=a904005d236bc2b692ae11b1c332ba4b54e3e2d7d26d8336f7b35ba1e28b4607
+[110/129] PASS JohnNirenberg.TreeCells 2.14s SHA256_SOURCE=5d9e21d1bafd36d2e14b0f3a3808f540f5c3e5cdfa41641daefd1aee733db4ca
+[111/129] PASS JohnNirenberg.TreeEstimate 1.46s SHA256_SOURCE=8e84aa110c63f829ac9251d02626e533636f487846303a486100cc7024f175f0
+[112/129] PASS JohnNirenberg 1.48s SHA256_SOURCE=6a8903f265f43e71578a71821e072bd6788526fd2e00687c387150b1505f3353
+[113/129] PASS Checks.Target 4.53s SHA256_SOURCE=e7b416410a63648061935adfbe625e6cd2a40e8ee77a489da4c717d58d25ad87
+[114/129] PASS Checks.Final 4.27s SHA256_SOURCE=5e52c64b24518eab17c7a5e5bbb731a5a8c378d2faf698d16f9084220504a26d
+'JohnNirenberg.dimensionFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.johnNirenberg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.exists_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.tensorEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.dimensionFree_of_parents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Mesh.comparison_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Law.gap_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Masks.boolean_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Masks.Change.norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Masks.comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.Entropy.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.sensitivity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.scalar_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.parent_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.pairing_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.parents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.dimensionFree_of_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+[115/129] PASS Checks.Progress 4.25s SHA256_SOURCE=7766b64b14788380e5a7f0a93b3854e6e89d1f83372a318f06bef231a72761cc
+[116/129] PASS JohnNirenbergStatement.Challenge 4.03s SHA256_SOURCE=3d1d14f1a5d47f27f101db50502b7d53ca80b4620a21013079b83e809c8583fa
+[117/129] PASS JohnNirenbergStatement.Solution 2.25s SHA256_SOURCE=3f1b71ccb435e87f789481a9df1125c8a536072bcd00ed2679ba918a28a1ec10
+./PaperV2/AllDyadic.lean:78:33: warning: This simp argument is unused:
+  allCubes
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[118/129] PASS PaperV2.AllDyadic 6.70s SHA256_SOURCE=4874667b891f5f42ed0418eca2e014f76c8259f9262628b93d5b7db8accf1274
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+[119/129] PASS PaperV2.NumberedScalar 4.28s SHA256_SOURCE=2fc721a998384f52c4107b6d9d4003d70621441ed4df5866b83e1efb42af7481
+./PaperV2/LiteralTargets.lean:32:20: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+./PaperV2/LiteralTargets.lean:32:35: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+./PaperV2/LiteralTargets.lean:32:39: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+./PaperV2/LiteralTargets.lean:32:39: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+./PaperV2/LiteralTargets.lean:32:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+[120/129] PASS PaperV2.LiteralTargets 2.03s SHA256_SOURCE=21307f75fa5c986f30d88c564de6d64dd148c5e07c3cbbb55149f88d25c41c4e
+[121/129] PASS PaperV2.FamilyTensor 2.17s SHA256_SOURCE=378ba803a399ca2282a829de5e27e5cd74451ceb412369b2a2a962d8556f25aa
+[122/129] PASS PaperV2.GridCore 1.99s SHA256_SOURCE=3bf769c45da4a6885b3ab65f1b0607c3d71a44f0215e4fd093aa2bf1c6b4ebec
+[123/129] PASS PaperV2.GridTests 2.25s SHA256_SOURCE=bc9b55b5b731126e6276ad35c022d417b33f16778734bf53f105eb57834d15b6
+./PaperV2/FamilyPacking.lean:26:18: warning: This simp argument is unused:
+  Finset.sum_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [test, ← Finset.sum_add_distrib]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+./PaperV2/FamilyPacking.lean:26:33: warning: This simp argument is unused:
+  ← Finset.sum_add_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [test, Finset.sum_div]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+./PaperV2/FamilyPacking.lean:42:66: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+[124/129] PASS PaperV2.FamilyPacking 3.13s SHA256_SOURCE=101089ed35c0dfe25fdbf100c476d2027fb050de6bcaa3ab9a8cd38212393df8
+./PaperV2/AuditTargets.lean:84:16: warning: This simp argument is unused:
+  Function.update_of_ne h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hold, insertHiddenPath, erasePath, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[125/129] PASS PaperV2.AuditTargets 5.46s SHA256_SOURCE=067f5905a5db7955fcc3547390de28f963ce155c7de7853b939e07be903cffcf
+./PaperV2/GridRemark.lean:158:21: warning: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+./PaperV2/GridRemark.lean:160:13: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+[126/129] PASS PaperV2.GridRemark 3.02s SHA256_SOURCE=c5f404ffb165e613e36966853a3c9925ea152d045131cc0666f3975e49879882
+./PaperV2/ProductVarianceBase.lean:75:0: warning: automatically included section variable(s) unused in theorem `JohnNirenberg.PaperV2.Product.smooth_same`:
+  [∀ (i : Fin d), IsProbabilityMeasure (μ i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : Fin d), IsProbabilityMeasure (μ i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+[127/129] PASS PaperV2.ProductVarianceBase 12.06s SHA256_SOURCE=bd191f735de7eda61d0bfedf4028019acec8eb287b5b7692b040e2c00ce09ef9
+./PaperV2/ProductVariance.lean:24:8: warning: automatically included section variable(s) unused in theorem `_private.PaperV2.ProductVariance.0.JohnNirenberg.PaperV2.Product.var_congr`:
+  [∀ (i : Fin d), IsProbabilityMeasure (μ i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : Fin d), IsProbabilityMeasure (μ i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+./PaperV2/ProductVariance.lean:57:8: warning: automatically included section variable(s) unused in theorem `_private.PaperV2.ProductVariance.0.JohnNirenberg.PaperV2.Product.remove`:
+  [∀ (i : Fin d), IsProbabilityMeasure (μ i)]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : Fin d), IsProbabilityMeasure (μ i)] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+./PaperV2/ProductVariance.lean:72:8: warning: automatically included section variable(s) unused in theorem `_private.PaperV2.ProductVariance.0.JohnNirenberg.PaperV2.Product.part_budget`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+[128/129] PASS PaperV2.ProductVariance 7.93s SHA256_SOURCE=190b4009419d757dca2ca3fe36298913aa709d39ea331fa3a1d68341a511b008
+JohnNirenbergStatement.explicit_bound : JohnNirenbergStatement.Explicit
+'JohnNirenbergStatement.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenbergStatement.answer : JohnNirenbergStatement.Question
+'JohnNirenbergStatement.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.arbitrary_packing : ∀ {d : ℕ} {Q : JohnNirenberg.Cube d} {f : JohnNirenberg.Point d → ℝ},
+  JohnNirenberg.Normalized Q f →
+    ∀ (s : ℝ),
+      JohnNirenberg.Three.shift 21 ≤ s →
+        ∀ (F : Finset (JohnNirenberg.Cube d)),
+          (∀ P ∈ F, JohnNirenberg.PaperV2.Desc Q P) →
+            (∀ P ∈ F, JohnNirenberg.mean P f ≤ s - JohnNirenberg.Three.shift 21) →
+              ∑ P ∈ F, JohnNirenberg.Three.selected f s P ≤
+                JohnNirenberg.Three.coeff *
+                  (3 / 4 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 19) +
+                      3 / 16 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 20) +
+                    1 / 16 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 21))
+'JohnNirenberg.PaperV2.arbitrary_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.Three.mass : ∀ {d : ℕ} {u : JohnNirenberg.Masks.Sign d → ℝ} {n : ℕ},
+  JohnNirenberg.Three.Enough d n →
+    JohnNirenberg.Masks.Boolean u →
+      JohnNirenberg.Masks.density u ≤ JohnNirenberg.Three.b →
+        JohnNirenberg.Three.massFloor * JohnNirenberg.Masks.density u ≤
+          JohnNirenberg.Masks.acc n (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ 19))
+                  (JohnNirenberg.Masks.hidden d) /
+                2 +
+              JohnNirenberg.Masks.acc n (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ 20))
+                  (JohnNirenberg.Masks.hidden d) /
+                4 +
+            JohnNirenberg.Masks.acc n (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ 21))
+                (JohnNirenberg.Masks.hidden d) /
+              4
+'JohnNirenberg.Three.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.Three.parent_energy : ∀ {d : ℕ} {u : JohnNirenberg.Masks.Sign d → ℝ},
+  JohnNirenberg.Masks.Boolean u →
+    ∀ {i : ℕ},
+      17 ≤ i →
+        ∀ (n : ℕ) (m : JohnNirenberg.Masks.Mask d),
+          JohnNirenberg.Three.energy u n m ≤
+            2 *
+                  JohnNirenberg.Three.pathMean (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ i))
+                    JohnNirenberg.Three.gain n m -
+                JohnNirenberg.Three.D / JohnNirenberg.Three.b *
+                  JohnNirenberg.Masks.acc n (JohnNirenberg.Three.kept u (JohnNirenberg.Three.δ i)) m +
+              JohnNirenberg.Three.error i * JohnNirenberg.Masks.project u m / JohnNirenberg.Three.b
+'JohnNirenberg.Three.parent_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenberg.PaperV2.weighted_error_strict : JohnNirenberg.Three.error 19 / 2 + JohnNirenberg.Three.error 20 / 4 +
+    JohnNirenberg.Three.error 21 / 4 <
+  1 / 2 ^ 8
+'JohnNirenberg.PaperV2.weighted_error_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.arbitrary_tensor : ∀ {d : ℕ} (Q : JohnNirenberg.Cube d) (F : Finset (JohnNirenberg.Cube d)),
+  (∀ P ∈ F, JohnNirenberg.PaperV2.Desc Q P) →
+    ∀ (u : JohnNirenberg.Cube d → JohnNirenberg.Masks.Sign d → ℝ) (n : ℕ),
+      MeasureTheory.IntegrableOn (fun x => (∑ P ∈ F, JohnNirenberg.Three.W P (u P) n x) ^ 2) Q.carrier
+          MeasureTheory.volume ∧
+        ∫ (x : JohnNirenberg.Point d) in Q.carrier, (∑ P ∈ F, JohnNirenberg.Three.W P (u P) n x) ^ 2 ≤
+          JohnNirenberg.Three.K *
+            ∑ P ∈ F,
+              JohnNirenberg.Three.energy (u P) n (JohnNirenberg.Masks.hidden d) * MeasureTheory.volume.real P.carrier
+'JohnNirenberg.PaperV2.arbitrary_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.pairing_literal : ∀ {m d : ℕ} {Q P : JohnNirenberg.Cube d} {f : JohnNirenberg.Point d → ℝ}
+  {s : ℝ},
+  JohnNirenberg.Normalized Q f →
+    P.carrier ⊆ Q.carrier →
+      JohnNirenberg.mean P f ≤ s - JohnNirenberg.Three.shift 21 →
+        19 ≤ m ∧ m ≤ 21 →
+          ∀ (n : ℕ),
+            (∫ (x : JohnNirenberg.Point d) in Q.carrier,
+                  (JohnNirenberg.Three.level f s m).indicator (JohnNirenberg.Three.weight f s n P) x) /
+                MeasureTheory.volume.real P.carrier ≥
+              JohnNirenberg.Three.retained (JohnNirenberg.Three.pick P f s) n m -
+                3 * JohnNirenberg.Three.k / (2 * JohnNirenberg.Three.L) *
+                    JohnNirenberg.Masks.density (JohnNirenberg.Three.pick P f s) /
+                  JohnNirenberg.Three.b
+'JohnNirenberg.PaperV2.pairing_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.grid_remark : ∀ {d : ℕ} {Q : JohnNirenberg.Cube d} {f : JohnNirenberg.Point d → ℝ},
+  1 ≤ d →
+    MeasureTheory.IntegrableOn f Q.carrier MeasureTheory.volume →
+      ∀ (B : ℝ),
+        0 < B →
+          (∀ (U : JohnNirenberg.Cube d), JohnNirenberg.PaperV2.GridTest Q U → JohnNirenberg.oscillation U f ≤ B) →
+            ∀ (t : ℝ), 0 < t → JohnNirenberg.tail Q f t ≤ 2 * Real.exp (-(Real.log 2 / 2 ^ 20) * t / B)
+'JohnNirenberg.PaperV2.grid_remark' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.mask_literal : ∀ {d : ℕ} {s t : ↑(Set.Icc 0 1)} {q : ℝ},
+  1 / 4 ≤ ↑s →
+    ↑s ≤ ↑t →
+      1 < q →
+        q ≤ 3 / 2 →
+          ∀ (σ : ℝ) (u : JohnNirenberg.Masks.Sign d → ℝ),
+            (((JohnNirenberg.Masks.letter s).tensor d).lp q fun a =>
+                JohnNirenberg.Masks.clip σ (JohnNirenberg.Masks.project u a)) ≤
+              ((JohnNirenberg.Masks.letter t).tensor d).lp (1 + ↑s / ↑t * (q - 1)) fun a =>
+                JohnNirenberg.Masks.clip σ (JohnNirenberg.Masks.project u a)
+'JohnNirenberg.PaperV2.mask_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.Masks.boolean_moment : ∀ {d : ℕ} {u : JohnNirenberg.Masks.Sign d → ℝ},
+  JohnNirenberg.Masks.Boolean u →
+    (((JohnNirenberg.Masks.letter JohnNirenberg.Masks.quarter).tensor d).avg fun m =>
+        JohnNirenberg.Masks.project u m ^ (13 / 9)) ≤
+      JohnNirenberg.Mesh.Φ (JohnNirenberg.Masks.density u)
+'JohnNirenberg.Masks.boolean_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.tangent_literal : ∀ {x A t : ℝ},
+  0 < t →
+    0 < A →
+      A ≤ 7 / 8 →
+        t ≤ A ^ 2 / 2 ^ 15 →
+          JohnNirenberg.Three.σ ≤ A ^ 2 / (3 * 2 ^ 11) →
+            x ≤ 1 →
+              2 ^ (1 / 5) * t ≤ x →
+                JohnNirenberg.Mesh.Φ x ≤
+                  JohnNirenberg.Three.star *
+                    (JohnNirenberg.Three.C A * A ^ (3 / 5) * (x - t) +
+                      JohnNirenberg.Three.D₀ A * A ^ (-2 / 5) *
+                        JohnNirenberg.Masks.clip JohnNirenberg.Three.σ x ^ (3 / 2))
+'JohnNirenberg.PaperV2.tangent_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.flow_literal : ∀ {d : ℕ} (u : JohnNirenberg.Masks.Sign d → ℝ),
+  JohnNirenberg.Masks.Boolean u →
+    ∀ (m N : ℕ),
+      19 ≤ m ∧ m ≤ 21 →
+        JohnNirenberg.Masks.acc N (JohnNirenberg.Three.flow u (JohnNirenberg.Three.δ m) JohnNirenberg.Three.σ (3 / 2))
+            (JohnNirenberg.Masks.hidden d) ≤
+          2 ^ (-2 - (3 + 17 * (↑m - 20)) / 128) * JohnNirenberg.Masks.density u
+'JohnNirenberg.PaperV2.flow_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.triple_literal : ∀ {x y c v : ℝ},
+  0 ≤ x →
+    0 ≤ y →
+      0 ≤ c →
+        x + y + c = 3 →
+          2 ≤ x + y →
+            0 < v →
+              (x - 1) ^ 2 + (y - 1) ^ 2 ≤ 2 * (x * Real.log x + y * Real.log y + c * Real.log c) ∧
+                (Real.exp (-v * x) - Real.exp (-v)) ^ 2 + (Real.exp (-v * y) - Real.exp (-v)) ^ 2 ≤
+                  1 / 2 * (1 - Real.exp (-v)) ^ 2 * (1 + Real.exp (-2 * v)) * ((x - 1) ^ 2 + (y - 1) ^ 2)
+'JohnNirenberg.PaperV2.triple_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.scalar_literal : ∀ {z : ℝ},
+  z ∈ Set.Icc 0 (JohnNirenberg.Three.b * (1 - JohnNirenberg.Three.b)) →
+    JohnNirenberg.Three.η * JohnNirenberg.Three.charge z +
+        JohnNirenberg.Three.D *
+          ((1 - JohnNirenberg.Three.b) * (1 - Real.exp (-2 * JohnNirenberg.Three.ρ * z)) +
+            z / JohnNirenberg.Three.b * Real.exp (-2 * JohnNirenberg.Three.ρ * z)) ≤
+      1 - Real.exp (-2 * JohnNirenberg.Three.ρ * z)
+'JohnNirenberg.PaperV2.scalar_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.Product.weighted_product_variance_literal : ∀ {d : ℕ} {Ω : Fin d → Type u_1}
+  [inst : (i : Fin d) → MeasurableSpace (Ω i)] (μ : (i : Fin d) → MeasureTheory.Measure (Ω i))
+  [∀ (i : Fin d), MeasureTheory.IsProbabilityMeasure (μ i)] {J : Type u_2} [inst_2 : Fintype J] {K : ℝ}
+  {W : J → Fin d → ℝ},
+  1 ≤ d →
+    (∀ (j : J) (i : Fin d), 1 ≤ W j i) →
+      (∀ (i : Fin d), ∑ j, 1 / W j i ≤ K) →
+        ∀ (F : J → JohnNirenberg.PaperV2.Product.X → ℝ),
+          (∀ (j : J), MeasureTheory.MemLp (F j) 2 (JohnNirenberg.PaperV2.Product.P μ)) →
+            ProbabilityTheory.variance (fun x => ∑ j, F j x) (JohnNirenberg.PaperV2.Product.P μ) ≤
+              K *
+                ∑ j,
+                  (ProbabilityTheory.variance (F j) (JohnNirenberg.PaperV2.Product.P μ) +
+                    ∑ i,
+                      (W j i - 1) *
+                        ∫ (x : (i : Fin d) → Ω i),
+                          ∫ (a : Ω i),
+                            (F j (Function.update x i a) - JohnNirenberg.PaperV2.Product.smooth μ i (F j) x) ^
+                              2 ∂μ i ∂JohnNirenberg.PaperV2.Product.P μ)
+'JohnNirenberg.PaperV2.Product.weighted_product_variance_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+JohnNirenberg.PaperV2.cut_literal : ∀ (c ξ p : ℝ),
+  1 ≤ ξ →
+    (JohnNirenberg.Three.Tensor.Near c → ξ = 1) →
+      0 < p ∧ p < 1 →
+        (ξ - 1) * JohnNirenberg.Three.Tensor.V p ≤ JohnNirenberg.Three.Tensor.credit c ξ p ∧
+          (ξ - 1) * JohnNirenberg.Three.Tensor.tent p ^ 2 +
+              (JohnNirenberg.Three.Tensor.nextCredit c ξ p false + JohnNirenberg.Three.Tensor.nextCredit c ξ p true) /
+                2 ≤
+            JohnNirenberg.Three.Tensor.credit c ξ p
+'JohnNirenberg.PaperV2.cut_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenberg.PaperV2.cut_outside : ∀ (c ξ p : ℝ),
+  p ∉ Set.Ioo 0 1 →
+    JohnNirenberg.Three.Tensor.nextCredit c ξ p false = 0 ∧ JohnNirenberg.Three.Tensor.nextCredit c ξ p true = 0
+'JohnNirenberg.PaperV2.cut_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.selected_union_volume : ∀ {d : ℕ} (f : JohnNirenberg.Point d → ℝ) (s : ℝ)
+  (P : JohnNirenberg.Cube d),
+  MeasureTheory.volume.real (JohnNirenberg.PaperV2.selectedUnion f s P) = JohnNirenberg.Three.selected f s P
+'JohnNirenberg.PaperV2.selected_union_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.arbitrary_packing_unions : ∀ {d : ℕ} {Q : JohnNirenberg.Cube d} {f : JohnNirenberg.Point d → ℝ},
+  JohnNirenberg.Normalized Q f →
+    ∀ (s : ℝ),
+      JohnNirenberg.Three.shift 21 ≤ s →
+        ∀ (F : Finset (JohnNirenberg.Cube d)),
+          (∀ P ∈ F, JohnNirenberg.PaperV2.Desc Q P) →
+            (∀ P ∈ F, JohnNirenberg.mean P f ≤ s - JohnNirenberg.Three.shift 21) →
+              ∑ P ∈ F, MeasureTheory.volume.real (JohnNirenberg.PaperV2.selectedUnion f s P) ≤
+                JohnNirenberg.Three.coeff *
+                  (3 / 4 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 19) +
+                      3 / 16 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 20) +
+                    1 / 16 * MeasureTheory.volume.real (Q.carrier ∩ JohnNirenberg.Three.level f s 21))
+'JohnNirenberg.PaperV2.arbitrary_packing_unions' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.hold_erasePath : ∀ {d n : ℕ} (i : Fin d) (w : JohnNirenberg.Three.Path d n) (e : Bool) (j : ℕ),
+  JohnNirenberg.Three.hold (JohnNirenberg.PaperV2.insertHiddenPath i (JohnNirenberg.PaperV2.erasePath i w)) i e j =
+    JohnNirenberg.Three.hold w i e j
+'JohnNirenberg.PaperV2.hold_erasePath' depends on axioms: [propext, Quot.sound]
+@JohnNirenberg.PaperV2.oneBasedSlice_succ : ∀ {d n : ℕ} (u : JohnNirenberg.Masks.Sign d → ℝ) (i : Fin d)
+  (w : JohnNirenberg.Three.Path d n) (e : Bool) (j : ℕ),
+  JohnNirenberg.PaperV2.oneBasedSlice u i (JohnNirenberg.PaperV2.erasePath i w) e (j + 1) =
+    JohnNirenberg.Three.slice u (JohnNirenberg.Masks.hidden d) w i e j
+'JohnNirenberg.PaperV2.oneBasedSlice_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.edge_literal : ∀ {d : ℕ} (u : JohnNirenberg.Masks.Sign d → ℝ) (n : ℕ) (i : Fin d) (e : Bool),
+  JohnNirenberg.Three.edge u n (JohnNirenberg.Masks.hidden d) i e =
+    ∑ j,
+      (1 / 3) ^ (↑j + 1) *
+        JohnNirenberg.PaperV2.avgOtherPath i fun w =>
+          (JohnNirenberg.PaperV2.oneBasedSlice u i w e (↑j + 1) -
+              JohnNirenberg.PaperV2.oneBasedSlice u i w e (↑j + 1 + 1)) ^
+            2
+'JohnNirenberg.PaperV2.edge_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JohnNirenberg.PaperV2.jump_energy_literal : ∀ {d : ℕ} (u : JohnNirenberg.Masks.Sign d → ℝ) (n : ℕ),
+  JohnNirenberg.Three.jumpEnergy u n (JohnNirenberg.Masks.hidden d) =
+    ∑ i,
+      ∑ j,
+        (1 / 3) ^ (↑j + 1) *
+          (((JohnNirenberg.PaperV2.avgOtherPath i fun w =>
+                (JohnNirenberg.PaperV2.oneBasedSlice u i w true (↑j + 1) -
+                    JohnNirenberg.PaperV2.oneBasedSlice u i w true (↑j + 1 + 1)) ^
+                  2) +
+              JohnNirenberg.PaperV2.avgOtherPath i fun w =>
+                (JohnNirenberg.PaperV2.oneBasedSlice u i w false (↑j + 1) -
+                    JohnNirenberg.PaperV2.oneBasedSlice u i w false (↑j + 1 + 1)) ^
+                  2) /
+            2)
+'JohnNirenberg.PaperV2.jump_energy_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenberg.PaperV2.horizon_literal : ∀ (d n : ℕ),
+  JohnNirenberg.Three.Enough d n ↔ ↑d * (1 / 3) ^ n ≤ (1 / 2) ^ 10 * (1 / 2) ^ d
+'JohnNirenberg.PaperV2.horizon_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+JohnNirenberg.PaperV2.cut_stays_outside : ∀ p ∉ Set.Ioo 0 1, 2 * p ∉ Set.Ioo 0 1 ∧ 2 * p - 1 ∉ Set.Ioo 0 1
+'JohnNirenberg.PaperV2.cut_stays_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+[129/129] PASS PaperV2 7.74s SHA256_SOURCE=acd266d9223f691eaa74303cf6bf9604ad1913426b56cecf8d4ba2fa9099628b
+'JohnNirenberg.Masks.boolean_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.Product.weighted_product_variance_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'JohnNirenberg.PaperV2.arbitrary_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.arbitrary_packing_unions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.arbitrary_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.cut_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.cut_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.cut_stays_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.edge_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.flow_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.grid_remark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.hold_erasePath' depends on axioms: [propext, Quot.sound]
+'JohnNirenberg.PaperV2.horizon_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.jump_energy_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.mask_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.oneBasedSlice_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.pairing_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.scalar_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.selected_union_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.tangent_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.triple_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.PaperV2.weighted_error_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenberg.Three.parent_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenbergStatement.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JohnNirenbergStatement.explicit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS all 129 local source modules, 26 uniquely named direct standard-axiom checks; 15 manuscript-numbered environments.
+EXIT=0

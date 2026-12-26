@@ -1,0 +1,25 @@
+PaperV2/AuditTargets.lean:84:16: warning: This simp argument is unused:
+  Function.update_of_ne h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hold, insertHiddenPath, erasePath, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+        9.60 real         1.21 user         1.90 sys
+          2550005760  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              153426  page reclaims
+               91994  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3863  voluntary context switches
+              116754  involuntary context switches
+         26710808579  instructions retired
+         13276950694  cycles elapsed
+           400519824  peak memory footprint
