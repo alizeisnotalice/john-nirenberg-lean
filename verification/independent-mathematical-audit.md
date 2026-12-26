@@ -1,5 +1,7 @@
 # Independent scope audit — Hexagon 2612.05986v2, John–Nirenberg for cubes
 
+*Historical scope review conducted before the final cold source replay. The replay subsequently passed all 129 modules and 26 checks on 2026-12-26; see [replay evidence](independent-source-replay-20261226.log).*
+
 **Scope.** Read-only mathematical/source audit of the pinned public manuscript and supplemental Lean definitions/proofs. No Mac Lean compiler or native Codex inference was run by this reviewer, and no manuscript/public repository was modified. The primary formalization agent owns the single local compiler. The independent full source-only replay remains the root's acceptance step.
 
 ## Provenance and count

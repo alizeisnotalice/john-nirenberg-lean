@@ -4,7 +4,7 @@ Public article *A three-level proof of the dimension-free John–Nirenberg inequ
 
 | Number | Literal content (article) | Upstream source / delta |
 |---|---|---|
-| Thm 1.1 | d≥1, every axis-parallel finite positive-side cube Q, real f∈L¹(Q), ordinary full B_Q in (0,∞), all λ>0; strict two-sided tail about f_Q ≤2 exp(−(log2)/2^20·λ/B_Q(f)) | Existing independent `JohnNirenbergStatement.Challenge.Explicit`; exact `Solution.explicit_bound` plus `answer` and full actual `johnNirenberg`. Main source scope correct. Need new independent source replay, not claim based on upstream badge alone. |
+| Thm 1.1 | d≥1, every axis-parallel finite positive-side cube Q, real f∈L¹(Q), ordinary full B_Q in (0,∞), all λ>0; strict two-sided tail about f_Q ≤2 exp(−(log2)/2^20·λ/B_Q(f)) | Existing independent `JohnNirenbergStatement.Challenge.Explicit`; exact `Solution.explicit_bound` plus `answer` and full actual `johnNirenberg`. Main source scope correct. Verified by the independent source-only replay of the complete supplement. |
 | Prop 2.1 | Any finite family of distinct dyadic parents with mean≤t21, arbitrary ancestor overlaps; `∑|E_U|≤2^-3/8(3/4 |B19|+3/16 |B20|+1/16 |B21|)` | Upstream `PackingFor` only specialized first-crossing tree; new `FamilyPacking.arbitrary_packing` extends complete square to arbitrary finite family; `AuditTargets.selected_union_volume` and `arbitrary_packing_unions` check actual union volume despite null boundaries. |
 | Prop 3.1 | Retained losses at all three thresholds, common horizon d·3^-n≤2^-10·2^-d, a≤b; coefficients 1/2,1/4,1/4, mass floor (1−2^-5)/3 | `Three.mass`, actual `Enough`, all binary Boolean inputs, precise unnormalized sums; `horizon_literal` proves equivalence of the exact two horizon expressions. |
 | Prop 3.2 | One parent actual exp test G, coordinate jumps, three energy inequalities with exact e_m and strict weighted e_m<2^-8 | `Three.parent_energy`, `Three.energy`, actual finite product coordinate laws; new `hold_erasePath`, `oneBasedSlice_succ`, `edge_literal`, and `jump_energy_literal` identify the actual other-coordinate path marginal and one-based reveal time; strict rational `weighted_error_strict`, because original `weighted_error` only non-strict. |
@@ -24,7 +24,7 @@ There are **15 numbered environments** total: one theorem, four propositions, ni
 
 ## Local actual build status at 12:50 Beijing
 
-All original v2 numbers have direct proof declarations. The added modules have each been individually checked by the Lean elaborator on the exact pinned dependency graph. Final combined PaperV2.lean guards: 18/18 exact axiom lists [propext, Classical.choice, Quot.sound], exit 0 (umbrella-2.log). In particular, Lemma 7.1 uses Mathlib's actual Measure.pi, coordinate replacement with a measure-preserving map proved on rectangles, Bochner Fubini for conditional averages/commutation, genuine L² Jensen/projection identity, and finite-family weighted martingale telescoping. No finite-discrete restriction remains. No prohibited proof construct in supplied Lean sources; the integer witnesses in original baseline are checked by decide +kernel. The baseline's original source-level verification is supplemented here but the fresh source-only replay of all original and supplemental modules together has not yet been performed; that is reserved for independent root replay. No public release or Palomar action.
+All original v2 numbers have direct proof declarations. The added modules have each been individually checked by the Lean elaborator on the exact pinned dependency graph. Final combined PaperV2.lean guards: 18/18 exact axiom lists [propext, Classical.choice, Quot.sound], exit 0 (umbrella-2.log). In particular, Lemma 7.1 uses Mathlib's actual Measure.pi, coordinate replacement with a measure-preserving map proved on rectangles, Bochner Fubini for conditional averages/commutation, genuine L² Jensen/projection identity, and finite-family weighted martingale telescoping. No finite-discrete restriction remains. No prohibited proof construct in supplied Lean sources; the integer witnesses in original baseline are checked by decide +kernel. These development checks were subsequently followed by the independent source-only replay on 2026-12-26: all 129 local modules and 26 direct standard-axiom checks passed.
 
 ## Final local joint audit
 
@@ -41,5 +41,4 @@ propext, Quot.sound. These are 15 paper-numbered environments plus explicit
 alternative representations, conjuncts, and interfaces, **not 26 research
 results**. The 129 local-source inventory and all nine locked dependencies
 also passed the source-only replay's static preflight. Full independent
-cold source replay remains pending; it is not inferred from this preflight
-or the prior baseline CI.
+cold source replay subsequently passed on 2026-12-26; see the [replay log](verification/independent-source-replay-20261226.log). This is independent of the static preflight and prior baseline CI.
